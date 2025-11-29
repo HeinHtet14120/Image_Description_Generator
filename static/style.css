@@ -112,23 +112,47 @@ main {
 
 .remove-btn {
     position: absolute;
-    top: 10px;
-    right: 10px;
-    background: rgba(255, 255, 255, 0.9);
-    border: none;
+    top: 12px;
+    right: 12px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(231, 76, 60, 0.2);
     border-radius: 50%;
-    width: 40px;
-    height: 40px;
+    width: 44px;
+    height: 44px;
     cursor: pointer;
-    font-size: 20px;
     color: #e74c3c;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15), 0 2px 4px rgba(231, 76, 60, 0.2);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    z-index: 10;
+}
+
+.remove-btn svg {
+    width: 20px;
+    height: 20px;
+    stroke: #e74c3c;
     transition: all 0.3s ease;
 }
 
 .remove-btn:hover {
-    background: white;
+    background: #e74c3c;
+    border-color: #e74c3c;
+    transform: scale(1.15) rotate(90deg);
+    box-shadow: 0 6px 20px rgba(231, 76, 60, 0.4), 0 4px 8px rgba(231, 76, 60, 0.3);
+}
+
+.remove-btn:hover svg {
+    stroke: white;
     transform: scale(1.1);
+}
+
+.remove-btn:active {
+    transform: scale(1.05) rotate(90deg);
+    box-shadow: 0 2px 8px rgba(231, 76, 60, 0.3);
 }
 
 .action-section {
