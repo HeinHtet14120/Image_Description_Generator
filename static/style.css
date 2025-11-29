@@ -252,6 +252,26 @@ main {
     font-weight: 500;
 }
 
+.developer-info {
+    text-align: center;
+    padding: 20px 30px;
+    border-top: 1px solid #e0e0e0;
+    background: #fafafa;
+    font-size: 0.75em;
+    color: #666;
+    margin-top: 30px;
+}
+
+.developer-info p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.developer-info span {
+    font-weight: 500;
+    color: #555;
+}
+
 @media (max-width: 600px) {
     header h1 {
         font-size: 2em;
